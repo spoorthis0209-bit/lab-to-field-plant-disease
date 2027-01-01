@@ -1,6 +1,6 @@
 """Run the full experiment grid: 4 models x 2 augmentations x 3 seeds = 24 runs.
 
-Models: your 2023 undergrad CNN (baseline), a small CNN, ResNet-50, ViT-S/16.
+Models: my 2023 undergrad CNN (baseline), a small CNN, ResNet-50, ViT-S/16.
 
 Finished runs are skipped, so if Colab disconnects just run this again.
 Usage
